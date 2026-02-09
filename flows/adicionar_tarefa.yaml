@@ -1,0 +1,14 @@
+appId: com.example.app_todo
+---
+- launchApp
+- tapOn:
+    id: "addTaskButton"
+- tapOn:
+    id: "taskInputField"
+- inputText: "Estudar Maestro"
+- hideKeyboard
+- tapOn:
+    id: "confirmAddTaskButton"
+- assertVisible: "Tarefa criada com sucesso!" 
+- assertVisible: "Estudar Maestro"
+- takeScreenshot: "TarefaCriadaComSucesso"
